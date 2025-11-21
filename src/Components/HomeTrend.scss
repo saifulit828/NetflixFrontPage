@@ -1,0 +1,43 @@
+.trend{
+   position: relative;
+   background: radial-gradient(50% 50% at 50% -420%,
+    rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+    h2{
+      font-size: 28px;
+      font-weight: 500;
+      color: #fff;
+    }
+    .trend_box{
+       border-radius: 10px;
+       position: relative;
+       transition: all .4s ease;
+       img{
+         border-radius: 10px;
+       }
+       &:hover{
+         transform: scale(1.1);
+       }
+       h3{
+         position: absolute;
+         bottom: -7px;
+         left: -24px;
+         z-index: 2;
+         font-size: 115px;
+         font-weight: 800;
+         color: #000;
+         -webkit-text-stroke: 2px rgb(255,255,255);
+       }
+    }
+    .slick-prev, .slick-next{
+       width: 21px !important;
+       height: 110px !important;
+       background-color: #2e2d2d !important;
+       border-radius: 25px !important;
+    }
+    .slick-prev {
+    left: -34px;
+     }
+     .slick-next {
+    right: -41px;
+}
+}

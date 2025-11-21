@@ -1,0 +1,56 @@
+@media (max-width:991px){
+    #homebanner img{
+    display: block;
+    margin: 0 auto;
+}
+#homebanner .col-lg-6{
+    width: 100% !important;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px !important;
+}
+#homebanner .col-lg-12{
+    display: block;
+    width: 100%;
+}
+#homebanner .col-lg-12 .flex{
+    margin-top: 80px !important;
+}
+#homebanner .col-lg-12 .flex h1{
+    font-size: 35px !important;
+    width: 100%;
+}
+#homebanner .col-lg-12 .form{
+    width: 100% !important;
+}
+#homeReason ul li{
+    padding: 10px !important;
+}
+#ReasonDesktop{
+     display: none;
+}
+#ReasonDesktop .slick-initialized .slick-slide{
+    margin: 0 15px !important;
+}
+h3{
+    font-size: 23px !important;
+}
+.trend .trend-box h3{
+    font-size: 72px !important;
+}
+#footer form input{
+    width: 65% !important;
+}
+#footer .col-lg-3{
+    width: 50% !important;
+}
+#footer .col-lg-3 h5{
+    margin-top: 15px !important;
+}
+}
+@media (min-width:992px){
+     #ReasonMobile{
+        display: none;
+     }
+}
