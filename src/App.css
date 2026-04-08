@@ -9,7 +9,7 @@
    box-sizing: border-box;
    position: absolute;
    height: 100%;
-   top: 0;
+   top:0;   
    margin: auto;
    width: 130%;
    left: -15%;
@@ -137,3 +137,99 @@
   z-index: 0;
 }
 
+
+.from_group{
+   position: relative;
+   margin-bottom: 20px;
+}
+.from_input{
+   width: 100%;
+   outline: none;
+   border-bottom: 1px solid #555;
+   padding: 10px;
+   font-size: 16px;
+   font-weight: 400;
+   color: #000;
+   transition: all .3s ease;
+}
+.from_input::placeholder{
+   color: transparent;
+}
+.from_label{
+   position: absolute;
+   top: 10px;
+   left: 10px;
+   transition: all .3s ease;
+   background-color: transparent;
+   pointer-events: none;
+   color: #000;
+}
+.from_input:focus + .from_label,
+.from_input:not(:placeholder-shown) + .from_label{
+    font-size: 14px;
+    top: -3px;
+    left: -5px;
+    background: linear-gradient(45deg, orange, purple);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+/* container must be position: relative so ::before can be absolute inside it */
+#about .bannerBtn {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  display: inline-block;
+  transition: all .4s ease;
+  font-weight: 700;    /* ensure size is predictable */
+  border-radius: 5px;          /* keep the same radius as inline style */
+}
+#about .bannerBtn:hover{
+   color: #000 !important;
+}
+/* the sliding overlay */
+#about .bannerBtn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;                     /* anchor from the left */
+  width: 25%;                  /* initial width */
+  height: 100%;
+  background-color: #fff !important;
+  color: #000 !important;
+  z-index: -1;                  /* above the button background */
+  transform-origin: left center;
+  transition: width .4s ease;  /* animate width */
+  pointer-events: none;        /* allow clicks through overlay */
+}
+
+/* expanded on hover */
+#about .bannerBtn:hover::before {
+  width: 100%;
+}
+/* aboutBtn */
+.aboutBtn{
+   position: relative;
+   z-index: 1;
+   transition: al .3s ease;
+   padding: 10px 40px;
+   background-color: #223232;
+   font-weight: 600;
+   border-radius: 5px;
+   color: #fff;
+}
+.aboutBtn::before{
+   position: absolute;
+   content: "";
+   top: 0;
+   right: 0;
+   width: 15%;
+   z-index: -1;
+   background-color: rgb(145, 5, 5);
+   border-radius: 5px;
+   color: #000;
+   height: 100%;
+   transition: all .3s ease;
+}
+.aboutBtn:hover::before{
+   width: 100%;
+}

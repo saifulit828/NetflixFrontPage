@@ -1,0 +1,143 @@
+#banner{
+    position: relative;
+    background:url(../assets/banner.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 0 0 0;
+    &::before{
+        position: absolute;
+        content: '';
+        top:0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0,0,0,0.4);
+        z-index: 1;
+    }
+    img{
+        position: relative;
+        z-index: 2;
+    }
+    .text_info{
+        position: relative;
+        z-index: 2;
+        text-align: right;
+        select{
+             outline: none;
+             cursor:pointer;
+             border-radius: 5px;
+        }
+    }
+    .banenr_info{
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        color: #fff;
+        margin-top: 150px;
+        margin-bottom: 100px;
+        h1{
+            font-size: 62px;
+            font-family: "Oswald", sans-serif;
+            line-height: 1;
+            padding-bottom: 10px;
+            width: 50%;
+            display: block;
+            text-align: center;
+            margin: 0 auto;
+        }
+         h6{
+            font-size: 20px;
+         }
+         p{
+            font-size: 16px;
+         }
+        .form_group2{
+           position: relative;
+           .form_input2{
+              outline: none;
+              font-size: 16px;
+              font-weight: 400;
+              text-transform: lowercase;
+              color: #a1a1a1;
+              border: 1px solid transparent;
+              background: linear-gradient(#000, #000) padding-box,
+                          linear-gradient(90deg, orangered, purple, skyblue, blue) border-box;
+               border-radius: 5px;
+               padding: 10px;
+               width: 40%;
+               transition: all .4s ease;
+               &::placeholder{
+                color: transparent;
+               }
+           }
+           .form_floting2{
+                position: absolute;
+                top: 10px;
+                left: 25%;
+                background: transparent;
+                padding: 0 4px;
+                color: #777;
+                pointer-events: none;
+                transition: all .4s ease;
+           }
+           .form_input2:focus ~ .form_floting2,
+           .form_input2:not(:placeholder-shown) ~ .form_floting2{
+               font-size: 14px;
+               top: -5px;
+               left: 25%;
+               background:linear-gradient(90deg, orangered, purple, skyblue, blue);
+               -webkit-background-clip: text;
+               -webkit-text-fill-color: transparent;
+           }
+        }
+    }
+    // bg color
+   .mainImg{
+        box-sizing: border-box;
+        overflow-x: hidden;
+        position: relative; 
+        height: 6.25rem;
+        z-index: 1;
+        .banner-before{
+            box-sizing: border-box;
+            position: absolute;
+            top: 0;
+            width: 130%;
+            height: 100%;
+            margin: auto;
+            left: -15%;
+            display: flex;
+            align-items: center;
+            border: solid .25rem  transparent;
+            border-top-left-radius: 50% 100%;
+            border-top-right-radius: 50% 100%;
+            border-bottom: none;
+            background:radial-gradient(
+                50% 500% at 50% -420%,
+                rgba(64,97,231, 0.4) 80%,
+                rgba(0,0,0,0.1) 100%
+            ), black;
+            background-clip: padding-box;
+            &::before{
+                position: absolute;
+                content: '';
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                z-index: -1;
+                border-radius: inherit;
+                margin-top: -.25rem;
+                background: linear-gradient(
+                   to right,
+                   rgba(33, 13, 22, 1) 16%,
+                   rgba(184, 40, 105, 1),
+                   rgba(229, 9, 20, 1),
+                   rgba(184, 40, 105, 1),
+                   rgba(33, 13, 22, 1) 84%
+               );
+            }
+        }
+    }
+}

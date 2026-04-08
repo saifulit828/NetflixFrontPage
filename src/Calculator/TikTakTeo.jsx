@@ -43,7 +43,15 @@ const TikTakTeo = () => {
         <div className="max-w-[500px] h-full object-contain bg-[#222] p-3 rounded-[5px] mt-[30px]">
             <h2 className="text-white font-bold capitalize underline text-center mb-3" style={{ color: "blue" }}>
                 TikTakTeo</h2>
-            <ul className="m-0 p-0 grid grid-cols-3 gap-2">
+                 {/* winner message */}
+                <p className="text-white text-center">{winner ? (<>
+                   Winner Player Is <span className="text-orange-700 font-bold text-2xl">{winner}</span>
+                </>) : (
+                     <>
+                       Next Player Turn Is <span className="text-blue-600 font-semibold">{isTurn ? "X" : "O"} </span>
+                     </>
+                )}</p>
+                <ul className="m-0 p-0 grid grid-cols-3 gap-2">
                 {Array.from({ length: 9 }).map((_, index) => {
                     const iswinnerCombo = Combination.includes(index);
                     return <li key={index}>

@@ -1,0 +1,47 @@
+@media (max-width:992px){
+    #banner img{
+    display: block;
+    margin: 0 auto;
+}
+#banner .text_info{
+    text-align: center !important;
+    margin-top: 20px !important;
+}
+#banner .banenr_info h1{
+    font-size: 46px;
+    line-height: 67px;
+    width: 100%;
+}
+#banner .banenr_info .form_group2 .form_input2{
+    width: 65%;
+}
+#banner .banenr_info .form_group2 .form_floting2{
+    left: 20px;
+}
+#banner .top_footer .form_group2 .form_input2:focus ~ .form_floting2, #banner .top_footer .form_group2 .form_input2:not(:placeholder-shown) ~ .form_floting2
+#footer .top_footer h2{
+    font-size: 20px;
+}
+#footer .top_footer .form_group2 .form_input2{
+    width: 62% !important;
+}
+#footer .top_footer .form_group2 .form_floting2{
+    left: 10px;
+    width: 62%;
+}
+#footer .top_footer .form_group2 .form_input2:focus ~ .form_floting2, #footer .top_footer .form_group2 .form_input2:not(:placeholder-shown) ~ .form_floting2{
+    left: -5px;
+}
+#footer select{
+     width: 30%;
+}
+#footer .row .col-lg-3{
+    width: 50% !important;
+}
+.desktop_view{
+    display: none !important;
+}
+.mobile_view{
+    display: block !important;
+}
+}

@@ -1,0 +1,93 @@
+#footer {
+    background-color: #000;
+    padding: 10px 0 30px 0;
+
+    .top_footer {
+        h2 {
+            font-size: 24px;
+            font-weight: 500;
+            text-transform: capitalize;
+            color: #fff;
+            font-family: "Oswald";
+            text-align: center;
+        }
+
+        .form_group2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+
+            .form_input2 {
+                outline: none;
+                width: 100%;
+                max-width: 400px;
+                font-size: 16px;
+                font-weight: 400;
+                transition: all .4s ease;
+                padding: 10px;
+                border-radius: 5px;
+                border: 1px solid #fff;
+                color: #fff;
+
+                &::placeholder {
+                    color: transparent;
+                }
+            }
+
+            .form_floting2 {
+                position: absolute;
+                left: 29%;
+                top: 16%;
+                 background-color: transparent;
+                pointer-events: none;
+                color: #fff;
+                transition: all .4s ease;
+            }
+
+            .form_input2:focus~.form_floting2,
+            .form_input2:not(:placeholder-shown)~.form_floting2 {
+                font-size: 14px;
+                top: -2%;
+                left: 27%;
+                background: linear-gradient(90deg, orangered, purple, blue, skyblue);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+
+            .form_input2:focus {
+                background: linear-gradient(90deg, orangered, purple, blue, skyblue);
+                background-repeat: no-repeat;
+                background-size: 100% 1px;
+                background-position: 0% 100%;
+            }
+        }
+    }
+    h3{
+        margin-top: 20px;
+        font-size: 20px;
+        font-weight: 500;
+        a{
+            color: #fff;
+            text-decoration: none;
+        }
+    }
+    h4{
+        font-size: 18px;
+        font-weight: 500;
+        text-transform: capitalize;
+        color: #fff;
+        margin-bottom: 10px;
+    }
+    ul{
+        li{
+            a{
+                font-size: 14px;
+                font-weight: 500;
+                text-transform: capitalize;
+                text-decoration: none;
+                color: #fff;
+            }
+        }
+    }
+}

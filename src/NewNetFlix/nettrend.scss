@@ -1,0 +1,102 @@
+#trend {
+     background: radial-gradient(50% 50% at 50% -420%,
+    rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+    position: relative;
+    z-index: 2;
+    margin-top: -10px;
+    .main_box {
+        position: relative;
+        padding: 0 10px;
+
+        img {
+            border-radius: 8px;
+        }
+        span {
+            position: absolute;
+            font-size: 100px;
+            font-weight: 800;
+            color: #000;
+            bottom: -5px;
+            left: -5px;
+            z-index: 2;
+            -webkit-text-stroke: 1px rgb(255, 255, 255);
+            text-shadow: 0px 5px 10px rgba(0, 0, 0, .4);
+        }
+    }
+.slick-prev, .slick-next{
+    width: 23px;
+    height: 91px;
+    padding: 5px;
+    color: #777;
+    background: #323232;
+    border-radius: 15px;
+}
+.slick-prev {
+    left: -35px;
+}
+.slick-prev:before {
+    left: -3px;
+    position: relative;
+}
+.slick-next:before {
+    position: relative;
+    left: -4px;
+}
+.slick-next {
+    right: -33px;
+}
+}
+// modal
+.modal{
+    position: relative;
+   --bs-modal-width: 650px !important;
+   .modal-header{
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    border-radius: 0 !important;
+    position: absolute;
+    top: 11px;
+    right: 32px;
+    z-index: 999;
+    .btn-close{
+    font-size: 24px;
+    opacity: 1;
+    filter: invert(1);
+}
+}
+.modal-body{
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: rgb(22,22,22);
+    ul{
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex;
+    gap: 10px;
+    li{
+        span{
+           display: inline-block;
+           background-color: rgb(80, 79, 79);
+           border-radius: 5px;
+           color: #fff;
+           padding: 5px;
+        }
+    }
+}
+p{
+    font-size: 16px;
+    line-height: 28px;
+    margin-top: 20px;
+    color: #fff;
+}
+}
+.Modal_img{
+    &:after{
+        position: absolute;
+        content: '';
+        z-index: 2;
+        background: linear-gradient(40deg, rgb(22, 22, 22) 24.16%, rgba(6, 10, 23, 0) 56.61%), linear-gradient(0deg, rgb(22, 22, 22) 3.91%, rgba(6, 10, 23, 0) 69.26%);
+        inset: 0;
+    }
+}
+}
